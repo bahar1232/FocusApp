@@ -91,7 +91,7 @@ class LockActivity : Activity() {
                 .setNegativeButton("ביטול", mainExecutor) { _, _ -> }
                 .build()
             prompt.authenticate(
-                null,
+                android.os.CancellationSignal(),
                 mainExecutor,
                 object : BiometricPrompt.AuthenticationCallback() {
                     override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult?) {
