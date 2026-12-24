@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusApp</string>
+    <string name="accessibility_description">זיהוי האפליקציה הפתוחה כדי להפעיל חסימה לפי ההגדרות שלך.</string>
+</resources>
